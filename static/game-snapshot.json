@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-25T14:47:55.993Z",
-  "sourceUrl": "https://api-web.nhle.com/v1/score/2026-12-24",
+  "checkedAt": "2026-12-26T14:12:06.219Z",
+  "sourceUrl": "https://api-web.nhle.com/v1/score/2026-12-25",
   "data": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "games": []
   }
 }
