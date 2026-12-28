@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-27T14:35:49.611Z",
-  "sourceUrl": "https://api-web.nhle.com/v1/score/2026-12-26",
+  "checkedAt": "2026-12-28T17:51:35.308Z",
+  "sourceUrl": "https://api-web.nhle.com/v1/score/2026-12-27",
   "data": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "games": [
       {
-        "id": 2026020601,
-        "start": "2026-12-26T23:00:00Z",
+        "id": 2026020612,
+        "start": "2026-12-27T20:00:00Z",
         "state": "OFF",
         "scheduleState": "OK",
         "away": {
-          "code": "TBL",
+          "code": "PHI",
           "score": 1,
-          "shots": 16
+          "shots": 21
         },
         "home": {
-          "code": "FLA",
-          "score": 4,
-          "shots": 42
+          "code": "CHI",
+          "score": 3,
+          "shots": 28
         },
         "period": 3,
         "periodType": "REG",
@@ -26,119 +26,109 @@
         "intermission": false,
         "outcome": "REG",
         "goalDetails": {
-          "gameId": 2026020601,
+          "gameId": 2026020612,
           "state": "OFF",
           "outcome": "REG",
           "shootout": false,
           "source": "NHL",
-          "sourceUrl": "https://www.nhl.com/gamecenter/2026020601",
+          "sourceUrl": "https://www.nhl.com/gamecenter/2026020612",
           "away": {
-            "code": "TBL",
+            "code": "PHI",
             "score": 1,
             "scorers": [
               {
-                "playerId": 8474590,
-                "name": "John Carlson",
+                "playerId": 8484142,
+                "name": "Denver Barkey",
                 "goals": 1
               }
             ],
             "complete": true
           },
           "home": {
-            "code": "FLA",
+            "code": "CHI",
+            "score": 3,
+            "scorers": [
+              {
+                "playerId": 8477479,
+                "name": "Tyler Bertuzzi",
+                "goals": 1
+              },
+              {
+                "playerId": 8483493,
+                "name": "Frank Nazar",
+                "goals": 2
+              }
+            ],
+            "complete": true
+          }
+        }
+      },
+      {
+        "id": 2026020614,
+        "start": "2026-12-27T22:00:00Z",
+        "state": "OFF",
+        "scheduleState": "OK",
+        "away": {
+          "code": "NYR",
+          "score": 4,
+          "shots": 19
+        },
+        "home": {
+          "code": "STL",
+          "score": 2,
+          "shots": 29
+        },
+        "period": 3,
+        "periodType": "REG",
+        "clock": "00:00",
+        "intermission": false,
+        "outcome": "REG",
+        "goalDetails": {
+          "gameId": 2026020614,
+          "state": "OFF",
+          "outcome": "REG",
+          "shootout": false,
+          "source": "NHL",
+          "sourceUrl": "https://www.nhl.com/gamecenter/2026020614",
+          "away": {
+            "code": "NYR",
             "score": 4,
             "scorers": [
               {
-                "playerId": 8477933,
-                "name": "Sam Reinhart",
+                "playerId": 8482666,
+                "name": "Scott Morrow",
                 "goals": 1
               },
               {
-                "playerId": 8480801,
-                "name": "Brady Tkachuk",
+                "playerId": 8481604,
+                "name": "Pavel Dorofeyev",
                 "goals": 1
               },
               {
-                "playerId": 8477409,
-                "name": "Carter Verhaeghe",
+                "playerId": 8482109,
+                "name": "Alexis Lafrenière",
                 "goals": 1
               },
               {
-                "playerId": 8473419,
-                "name": "Brad Marchand",
+                "playerId": 8476468,
+                "name": "J.T. Miller",
                 "goals": 1
               }
             ],
             "complete": true
-          }
-        }
-      },
-      {
-        "id": 2026020602,
-        "start": "2026-12-27T00:00:00Z",
-        "state": "OFF",
-        "scheduleState": "OK",
-        "away": {
-          "code": "NYI",
-          "score": 2,
-          "shots": 26
-        },
-        "home": {
-          "code": "BOS",
-          "score": 5,
-          "shots": 25
-        },
-        "period": 3,
-        "periodType": "REG",
-        "clock": "00:00",
-        "intermission": false,
-        "outcome": "REG",
-        "goalDetails": {
-          "gameId": 2026020602,
-          "state": "OFF",
-          "outcome": "REG",
-          "shootout": false,
-          "source": "NHL",
-          "sourceUrl": "https://www.nhl.com/gamecenter/2026020602",
-          "away": {
-            "code": "NYI",
+          },
+          "home": {
+            "code": "STL",
             "score": 2,
             "scorers": [
               {
-                "playerId": 8481601,
-                "name": "Simon Holmstrom",
+                "playerId": 8483463,
+                "name": "Aleksanteri Kaskimaki",
                 "goals": 1
               },
               {
-                "playerId": 8481711,
-                "name": "Matias Maccelli",
-                "goals": 1
-              }
-            ],
-            "complete": true
-          },
-          "home": {
-            "code": "BOS",
-            "score": 5,
-            "scorers": [
-              {
-                "playerId": 8478401,
-                "name": "Pavel Zacha",
-                "goals": 2
-              },
-              {
-                "playerId": 8485395,
-                "name": "James Hagens",
-                "goals": 1
-              },
-              {
-                "playerId": 8483489,
-                "name": "Fraser Minten",
-                "goals": 1
-              },
-              {
-                "playerId": 8481219,
-                "name": "Jonathan Aspirot",
+                "playerId": 8480459,
+                "name": "Pius Suter",
                 "goals": 1
               }
             ],
@@ -147,108 +137,108 @@
         }
       },
       {
-        "id": 2026020603,
-        "start": "2026-12-27T00:00:00Z",
+        "id": 2026020613,
+        "start": "2026-12-27T23:00:00Z",
         "state": "OFF",
         "scheduleState": "OK",
         "away": {
-          "code": "NJD",
-          "score": 1,
-          "shots": 26
+          "code": "EDM",
+          "score": 4,
+          "shots": 29
         },
         "home": {
-          "code": "BUF",
-          "score": 5,
-          "shots": 27
-        },
-        "period": 3,
-        "periodType": "REG",
-        "clock": "00:00",
-        "intermission": false,
-        "outcome": "REG",
-        "goalDetails": {
-          "gameId": 2026020603,
-          "state": "OFF",
-          "outcome": "REG",
-          "shootout": false,
-          "source": "NHL",
-          "sourceUrl": "https://www.nhl.com/gamecenter/2026020603",
-          "away": {
-            "code": "NJD",
-            "score": 1,
-            "scorers": [
-              {
-                "playerId": 8481721,
-                "name": "Arseny Gritsyuk",
-                "goals": 1
-              }
-            ],
-            "complete": true
-          },
-          "home": {
-            "code": "BUF",
-            "score": 5,
-            "scorers": [
-              {
-                "playerId": 8479420,
-                "name": "Tage Thompson",
-                "goals": 2
-              },
-              {
-                "playerId": 8482659,
-                "name": "Josh Doan",
-                "goals": 2
-              },
-              {
-                "playerId": 8479359,
-                "name": "Beck Malenstyn",
-                "goals": 1
-              }
-            ],
-            "complete": true
-          }
-        }
-      },
-      {
-        "id": 2026020604,
-        "start": "2026-12-27T00:00:00Z",
-        "state": "OFF",
-        "scheduleState": "OK",
-        "away": {
-          "code": "TOR",
-          "score": 2,
-          "shots": 32
-        },
-        "home": {
-          "code": "MTL",
+          "code": "CBJ",
           "score": 3,
-          "shots": 27
+          "shots": 28
         },
         "period": 4,
         "periodType": "OT",
-        "clock": "02:16",
+        "clock": "03:39",
         "intermission": false,
         "outcome": "OT",
         "goalDetails": {
-          "gameId": 2026020604,
+          "gameId": 2026020613,
           "state": "OFF",
           "outcome": "OT",
           "shootout": false,
           "source": "NHL",
-          "sourceUrl": "https://www.nhl.com/gamecenter/2026020604",
+          "sourceUrl": "https://www.nhl.com/gamecenter/2026020613",
           "away": {
-            "code": "TOR",
-            "score": 2,
+            "code": "EDM",
+            "score": 4,
             "scorers": [
               {
-                "playerId": 8479520,
-                "name": "Brandon Duhaime",
+                "playerId": 8481617,
+                "name": "Vasily Podkolzin",
+                "goals": 2
+              },
+              {
+                "playerId": 8486161,
+                "name": "Owen Michaels",
                 "goals": 1
               },
               {
-                "playerId": 8479318,
-                "name": "Auston Matthews",
+                "playerId": 8478402,
+                "name": "Connor McDavid",
                 "goals": 1
+              }
+            ],
+            "complete": true
+          },
+          "home": {
+            "code": "CBJ",
+            "score": 3,
+            "scorers": [
+              {
+                "playerId": 8482720,
+                "name": "Matthew Knies",
+                "goals": 2
+              },
+              {
+                "playerId": 8482705,
+                "name": "Cole Sillinger",
+                "goals": 1
+              }
+            ],
+            "complete": true
+          }
+        }
+      },
+      {
+        "id": 2026020615,
+        "start": "2026-12-28T00:00:00Z",
+        "state": "OFF",
+        "scheduleState": "OK",
+        "away": {
+          "code": "DAL",
+          "score": 2,
+          "shots": 18
+        },
+        "home": {
+          "code": "MTL",
+          "score": 3,
+          "shots": 31
+        },
+        "period": 4,
+        "periodType": "OT",
+        "clock": "00:09",
+        "intermission": false,
+        "outcome": "OT",
+        "goalDetails": {
+          "gameId": 2026020615,
+          "state": "OFF",
+          "outcome": "OT",
+          "shootout": false,
+          "source": "NHL",
+          "sourceUrl": "https://www.nhl.com/gamecenter/2026020615",
+          "away": {
+            "code": "DAL",
+            "score": 2,
+            "scorers": [
+              {
+                "playerId": 8482740,
+                "name": "Wyatt Johnston",
+                "goals": 2
               }
             ],
             "complete": true
@@ -258,13 +248,13 @@
             "score": 3,
             "scorers": [
               {
-                "playerId": 8482775,
-                "name": "Oliver Kapanen",
+                "playerId": 8476875,
+                "name": "Mike Matheson",
                 "goals": 1
               },
               {
-                "playerId": 8480018,
-                "name": "Nick Suzuki",
+                "playerId": 8476981,
+                "name": "Josh Anderson",
                 "goals": 1
               },
               {
@@ -278,243 +268,19 @@
         }
       },
       {
-        "id": 2026020606,
-        "start": "2026-12-27T00:00:00Z",
+        "id": 2026020616,
+        "start": "2026-12-28T00:00:00Z",
         "state": "OFF",
         "scheduleState": "OK",
         "away": {
-          "code": "PIT",
-          "score": 2,
-          "shots": 17
-        },
-        "home": {
-          "code": "CAR",
-          "score": 8,
-          "shots": 30
-        },
-        "period": 3,
-        "periodType": "REG",
-        "clock": "00:00",
-        "intermission": false,
-        "outcome": "REG",
-        "goalDetails": {
-          "gameId": 2026020606,
-          "state": "OFF",
-          "outcome": "REG",
-          "shootout": false,
-          "source": "NHL",
-          "sourceUrl": "https://www.nhl.com/gamecenter/2026020606",
-          "away": {
-            "code": "PIT",
-            "score": 2,
-            "scorers": [
-              {
-                "playerId": 8481725,
-                "name": "Elmer Soderblom",
-                "goals": 1
-              },
-              {
-                "playerId": 8483487,
-                "name": "Rutger McGroarty",
-                "goals": 1
-              }
-            ],
-            "complete": true
-          },
-          "home": {
-            "code": "CAR",
-            "score": 8,
-            "scorers": [
-              {
-                "playerId": 8477940,
-                "name": "Nikolaj Ehlers",
-                "goals": 1
-              },
-              {
-                "playerId": 8480830,
-                "name": "Andrei Svechnikov",
-                "goals": 1
-              },
-              {
-                "playerId": 8480762,
-                "name": "Eric Robinson",
-                "goals": 1
-              },
-              {
-                "playerId": 8482702,
-                "name": "Logan Stankoven",
-                "goals": 1
-              },
-              {
-                "playerId": 8476921,
-                "name": "Jordan Martinook",
-                "goals": 1
-              },
-              {
-                "playerId": 8482093,
-                "name": "Seth Jarvis",
-                "goals": 1
-              },
-              {
-                "playerId": 8476906,
-                "name": "Shayne Gostisbehere",
-                "goals": 1
-              },
-              {
-                "playerId": 8482809,
-                "name": "Jackson Blake",
-                "goals": 1
-              }
-            ],
-            "complete": true
-          }
-        }
-      },
-      {
-        "id": 2026020607,
-        "start": "2026-12-27T00:00:00Z",
-        "state": "OFF",
-        "scheduleState": "OK",
-        "away": {
-          "code": "DET",
-          "score": 1,
-          "shots": 18
-        },
-        "home": {
-          "code": "NSH",
-          "score": 3,
-          "shots": 39
-        },
-        "period": 3,
-        "periodType": "REG",
-        "clock": "00:00",
-        "intermission": false,
-        "outcome": "REG",
-        "goalDetails": {
-          "gameId": 2026020607,
-          "state": "OFF",
-          "outcome": "REG",
-          "shootout": false,
-          "source": "NHL",
-          "sourceUrl": "https://www.nhl.com/gamecenter/2026020607",
-          "away": {
-            "code": "DET",
-            "score": 1,
-            "scorers": [
-              {
-                "playerId": 8481607,
-                "name": "Albert Johansson",
-                "goals": 1
-              }
-            ],
-            "complete": true
-          },
-          "home": {
-            "code": "NSH",
-            "score": 3,
-            "scorers": [
-              {
-                "playerId": 8482145,
-                "name": "Mavrik Bourque",
-                "goals": 1
-              },
-              {
-                "playerId": 8476887,
-                "name": "Filip Forsberg",
-                "goals": 1
-              },
-              {
-                "playerId": 8479525,
-                "name": "Ross Colton",
-                "goals": 1
-              }
-            ],
-            "complete": true
-          }
-        }
-      },
-      {
-        "id": 2026020608,
-        "start": "2026-12-27T00:00:00Z",
-        "state": "OFF",
-        "scheduleState": "OK",
-        "away": {
-          "code": "WPG",
-          "score": 3,
-          "shots": 29
-        },
-        "home": {
-          "code": "MIN",
-          "score": 2,
-          "shots": 32
-        },
-        "period": 3,
-        "periodType": "REG",
-        "clock": "00:00",
-        "intermission": false,
-        "outcome": "REG",
-        "goalDetails": {
-          "gameId": 2026020608,
-          "state": "OFF",
-          "outcome": "REG",
-          "shootout": false,
-          "source": "NHL",
-          "sourceUrl": "https://www.nhl.com/gamecenter/2026020608",
-          "away": {
-            "code": "WPG",
-            "score": 3,
-            "scorers": [
-              {
-                "playerId": 8479393,
-                "name": "Noah Gregor",
-                "goals": 1
-              },
-              {
-                "playerId": 8482110,
-                "name": "Dawson Mercer",
-                "goals": 1
-              },
-              {
-                "playerId": 8480289,
-                "name": "Morgan Barron",
-                "goals": 1
-              }
-            ],
-            "complete": true
-          },
-          "home": {
-            "code": "MIN",
-            "score": 2,
-            "scorers": [
-              {
-                "playerId": 8480800,
-                "name": "Quinn Hughes",
-                "goals": 1
-              },
-              {
-                "playerId": 8481557,
-                "name": "Matt Boldy",
-                "goals": 1
-              }
-            ],
-            "complete": true
-          }
-        }
-      },
-      {
-        "id": 2026020605,
-        "start": "2026-12-27T01:00:00Z",
-        "state": "OFF",
-        "scheduleState": "OK",
-        "away": {
-          "code": "CBJ",
+          "code": "BOS",
           "score": 4,
-          "shots": 28
+          "shots": 16
         },
         "home": {
-          "code": "WSH",
-          "score": 6,
-          "shots": 33
+          "code": "NJD",
+          "score": 1,
+          "shots": 34
         },
         "period": 3,
         "periodType": "REG",
@@ -522,109 +288,46 @@
         "intermission": false,
         "outcome": "REG",
         "goalDetails": {
-          "gameId": 2026020605,
+          "gameId": 2026020616,
           "state": "OFF",
           "outcome": "REG",
           "shootout": false,
           "source": "NHL",
-          "sourceUrl": "https://www.nhl.com/gamecenter/2026020605",
+          "sourceUrl": "https://www.nhl.com/gamecenter/2026020616",
           "away": {
-            "code": "CBJ",
+            "code": "BOS",
             "score": 4,
             "scorers": [
               {
-                "playerId": 8476923,
-                "name": "Damon Severson",
+                "playerId": 8483489,
+                "name": "Fraser Minten",
                 "goals": 1
               },
               {
-                "playerId": 8482660,
-                "name": "Kent Johnson",
-                "goals": 2
+                "playerId": 8482177,
+                "name": "Marat Khusnutdinov",
+                "goals": 1
               },
               {
-                "playerId": 8483432,
-                "name": "Luca Del Bel Belluz",
+                "playerId": 8483505,
+                "name": "Matthew Poitras",
+                "goals": 1
+              },
+              {
+                "playerId": 8477956,
+                "name": "David Pastrnak",
                 "goals": 1
               }
             ],
             "complete": true
           },
           "home": {
-            "code": "WSH",
-            "score": 6,
-            "scorers": [
-              {
-                "playerId": 8477949,
-                "name": "Alex Tuch",
-                "goals": 3
-              },
-              {
-                "playerId": 8480873,
-                "name": "Rasmus Sandin",
-                "goals": 2
-              },
-              {
-                "playerId": 8481656,
-                "name": "Aliaksei Protas",
-                "goals": 1
-              }
-            ],
-            "complete": true
-          }
-        }
-      },
-      {
-        "id": 2026020609,
-        "start": "2026-12-27T03:00:00Z",
-        "state": "OFF",
-        "scheduleState": "OK",
-        "away": {
-          "code": "VAN",
-          "score": 1,
-          "shots": 24
-        },
-        "home": {
-          "code": "CGY",
-          "score": 2,
-          "shots": 26
-        },
-        "period": 3,
-        "periodType": "REG",
-        "clock": "00:00",
-        "intermission": false,
-        "outcome": "REG",
-        "goalDetails": {
-          "gameId": 2026020609,
-          "state": "OFF",
-          "outcome": "REG",
-          "shootout": false,
-          "source": "NHL",
-          "sourceUrl": "https://www.nhl.com/gamecenter/2026020609",
-          "away": {
-            "code": "VAN",
+            "code": "NJD",
             "score": 1,
             "scorers": [
               {
-                "playerId": 8478444,
-                "name": "Brock Boeser",
-                "goals": 1
-              }
-            ],
-            "complete": true
-          },
-          "home": {
-            "code": "CGY",
-            "score": 2,
-            "scorers": [
-              {
-                "playerId": 8483495,
-                "name": "Simon Nemec",
-                "goals": 1
-              },
-              {
-                "playerId": 8478136,
-                "name": "Jake Middleton",
+                "playerId": 8476462,
+                "name": "Dougie Hamilton",
                 "goals": 1
               }
             ],
@@ -633,19 +336,19 @@
         }
       },
       {
-        "id": 2026020610,
-        "start": "2026-12-27T03:00:00Z",
+        "id": 2026020617,
+        "start": "2026-12-28T00:00:00Z",
         "state": "OFF",
         "scheduleState": "OK",
         "away": {
-          "code": "UTA",
-          "score": 0,
+          "code": "OTT",
+          "score": 1,
           "shots": 31
         },
         "home": {
-          "code": "LAK",
-          "score": 4,
-          "shots": 29
+          "code": "NYI",
+          "score": 2,
+          "shots": 28
         },
         "period": 3,
         "periodType": "REG",
@@ -653,31 +356,37 @@
         "intermission": false,
         "outcome": "REG",
         "goalDetails": {
-          "gameId": 2026020610,
+          "gameId": 2026020617,
           "state": "OFF",
           "outcome": "REG",
           "shootout": false,
           "source": "NHL",
-          "sourceUrl": "https://www.nhl.com/gamecenter/2026020610",
+          "sourceUrl": "https://www.nhl.com/gamecenter/2026020617",
           "away": {
-            "code": "UTA",
-            "score": 0,
-            "scorers": [],
+            "code": "OTT",
+            "score": 1,
+            "scorers": [
+              {
+                "playerId": 8477444,
+                "name": "Andre Burakovsky",
+                "goals": 1
+              }
+            ],
             "complete": true
           },
           "home": {
-            "code": "LAK",
-            "score": 4,
+            "code": "NYI",
+            "score": 2,
             "scorers": [
               {
-                "playerId": 8477942,
-                "name": "Kevin Fiala",
-                "goals": 2
+                "playerId": 8483441,
+                "name": "Quinn Finley",
+                "goals": 1
               },
               {
-                "playerId": 8477960,
-                "name": "Adrian Kempe",
-                "goals": 2
+                "playerId": 8481237,
+                "name": "Kyle MacLean",
+                "goals": 1
               }
             ],
             "complete": true
@@ -685,71 +394,71 @@
         }
       },
       {
-        "id": 2026020611,
-        "start": "2026-12-27T03:00:00Z",
+        "id": 2026020618,
+        "start": "2026-12-28T01:00:00Z",
         "state": "OFF",
         "scheduleState": "OK",
         "away": {
-          "code": "VGK",
+          "code": "COL",
           "score": 3,
-          "shots": 27
+          "shots": 38
         },
         "home": {
-          "code": "SJS",
+          "code": "ANA",
           "score": 4,
-          "shots": 23
+          "shots": 25
         },
-        "period": 5,
-        "periodType": "SO",
+        "period": 3,
+        "periodType": "REG",
         "clock": "00:00",
         "intermission": false,
-        "outcome": "SO",
+        "outcome": "REG",
         "goalDetails": {
-          "gameId": 2026020611,
+          "gameId": 2026020618,
           "state": "OFF",
-          "outcome": "SO",
-          "shootout": true,
+          "outcome": "REG",
+          "shootout": false,
           "source": "NHL",
-          "sourceUrl": "https://www.nhl.com/gamecenter/2026020611",
+          "sourceUrl": "https://www.nhl.com/gamecenter/2026020618",
           "away": {
-            "code": "VGK",
+            "code": "COL",
             "score": 3,
             "scorers": [
               {
-                "playerId": 8476448,
-                "name": "William Karlsson",
-                "goals": 1
+                "playerId": 8477492,
+                "name": "Nathan MacKinnon",
+                "goals": 2
               },
               {
-                "playerId": 8478403,
-                "name": "Jack Eichel",
-                "goals": 1
-              },
-              {
-                "playerId": 8477447,
-                "name": "Shea Theodore",
+                "playerId": 8475754,
+                "name": "Brock Nelson",
                 "goals": 1
               }
             ],
             "complete": true
           },
           "home": {
-            "code": "SJS",
+            "code": "ANA",
             "score": 4,
             "scorers": [
               {
-                "playerId": 8476885,
-                "name": "Jacob Trouba",
+                "playerId": 8475798,
+                "name": "Mikael Granlund",
                 "goals": 1
               },
               {
-                "playerId": 8484227,
-                "name": "Will Smith",
+                "playerId": 8483482,
+                "name": "Tristan Luneau",
                 "goals": 1
               },
               {
-                "playerId": 8475726,
-                "name": "Tyler Toffoli",
+                "playerId": 8484153,
+                "name": "Leo Carlsson",
+                "goals": 1
+              },
+              {
+                "playerId": 8483445,
+                "name": "Cutter Gauthier",
                 "goals": 1
               }
             ],
